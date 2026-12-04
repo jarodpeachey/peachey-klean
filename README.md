@@ -29,7 +29,8 @@ Each phone keeps its own check-offs.
 | Colours, fonts, both themes | `src/index.css` (top of file) |
 | Home page | `src/pages/HomePage.jsx` |
 | Person to-do page | `src/pages/PersonPage.jsx` |
-| Section order (weekly → every day → today) | `buildSections` in `src/lib/schedule.js` |
+| Day names, colours, time goals, deep-clean themes | `src/data/days.js` |
+| Section order (deep clean → every day → today) | `buildSections` in `src/lib/schedule.js` |
 | localStorage state | `src/context/AppState.jsx` |
 
 ## CSV format
@@ -43,7 +44,7 @@ wife,Week 1,Wash bed sheets
 ```
 
 - **person**: `wife`, `husband`, or `both`
-- **section**: `Everyday`, `Monday` to `Friday`, or `Week 1` to `Week 4`
+- **section**: `Everyday`, `Monday` to `Sunday`, or `Week 1` to `Week 4` (the monthly deep clean)
 
 To change the built-in schedule, replace `src/data/schedule.csv` and rebuild. To change it on one phone only, use **Import CSV** on the Home page.
 That override is saved on that phone, and *Reset* removes it.
@@ -51,5 +52,6 @@ That override is saved on that phone, and *Reset* removes it.
 ## How resets work
 
 - Every day and weekday tasks clear at midnight.
-- The weekly project clears on Monday. The four weekly projects rotate Week 1 → 4 → 1.
-  Use the "This week is…" chips on Home to line the rotation up with your calendar.
+- The monthly deep clean follows the calendar: the week containing the 1st Saturday of the month gets Week 1 (Kitchen), the 2nd Saturday Week 2, and so on.
+  It stays pinned all week (Mon–Sun), so big jobs can move to another day. Its check-offs clear on Monday.
+  A week with a 5th Saturday has no deep clean and is free for catching up.

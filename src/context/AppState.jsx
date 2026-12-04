@@ -1,7 +1,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo } from 'react';
 import defaultCsv from '../data/schedule.csv?raw';
 import { parseSchedule } from '../lib/schedule';
-import { dayKey, daysBetween, rotationWeek, weekStart } from '../lib/dates';
+import { dayKey, daysBetween, deepCleanWeek, weekStart } from '../lib/dates';
 import { useLocalStorage } from '../lib/useLocalStorage';
 import { useNow } from '../lib/useNow';
 
@@ -13,13 +13,12 @@ export function AppStateProvider({ children }) {
   const [importedCsv, setImportedCsv] = useLocalStorage('homeEdit.scheduleCsv', null);
   const [importMeta, setImportMeta] = useLocalStorage('homeEdit.scheduleMeta', null);
   const [checks, setChecks] = useLocalStorage('homeEdit.checks', {});
-  const [weekOffset, setWeekOffset] = useLocalStorage('homeEdit.weekOffset', 0);
 
   const schedule = useMemo(() => parseSchedule(importedCsv ?? defaultCsv).schedule, [importedCsv]);
 
   const today = dayKey(now);
   const periods = useMemo(() => ({ day: today, week: 'week-of-' + dayKey(weekStart(now)) }), [today]); // eslint-disable-line react-hooks/exhaustive-deps
-  const week = rotationWeek(now, weekOffset);
+  const week = deepCleanWeek(now); // 1-4, or null on a 5th-Saturday week
 
   // Drop check-offs from old days/weeks so storage stays small.
   useEffect(() => {
@@ -57,8 +56,6 @@ export function AppStateProvider({ children }) {
   const value = {
     now,
     week,
-    weekOffset,
-    setWeekOffset,
     schedule,
     importMeta,
     isCustomSchedule: importedCsv != null,

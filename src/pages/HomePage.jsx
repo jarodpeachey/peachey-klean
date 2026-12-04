@@ -1,18 +1,23 @@
 import { useAppState } from '../context/AppState';
 import { PEOPLE } from '../data/people';
-import { formatLongDate } from '../lib/dates';
+import { DAY_THEMES, DEEP_CLEAN } from '../data/days';
+import { DAY_NAMES, formatLongDate } from '../lib/dates';
 import PersonCard from '../components/PersonCard';
-import WeekPicker from '../components/WeekPicker';
 import ScheduleSettings from '../components/ScheduleSettings';
 
+const WEEK_ORDER = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+
 const PRINCIPLES = [
-  { n: '01', title: 'A little, daily', body: 'A few small resets every day mean you never face a big mess.' },
-  { n: '02', title: 'One focus a weekday', body: 'Each weekday has its own short job, so no one evening gets heavy.' },
-  { n: '03', title: 'One project a week', body: 'A single deeper task, done whenever it fits. Weekends stay free.' },
+  { n: '01', title: 'A little, daily', body: 'Small resets every day so a big mess never builds up.' },
+  { n: '02', title: 'One room a weekday', body: '15–20 minutes each on one room, so no evening gets heavy.' },
+  { n: '03', title: 'Saturday refresh', body: 'Bedding, towels and floors, plus one monthly deep clean. Big jobs can move to another day.' },
+  { n: '04', title: 'A slow Sunday', body: 'Five to ten minutes to get ready for Monday, then rest.' },
 ];
 
 export default function HomePage() {
-  const { now, week, schedule } = useAppState();
+  const { now, week } = useAppState();
+  const todayName = DAY_NAMES[now.getDay()];
+  const today = DAY_THEMES[todayName];
 
   return (
     <main className="page page--home">
@@ -24,7 +29,9 @@ export default function HomePage() {
       </header>
 
       <section className="home-block">
-        <h2 className="home-block__title">Today</h2>
+        <p className="eyebrow">Today</p>
+        <h2 className="home-block__title">{today.name}</h2>
+        <p className="home-block__note">Time goal: {today.time}</p>
         <div className="person-grid">
           {Object.values(PEOPLE).map((p) => (
             <PersonCard key={p.id} person={p} />
@@ -33,16 +40,31 @@ export default function HomePage() {
       </section>
 
       <section className="home-block">
-        <h2 className="home-block__title">This Week's Projects</h2>
-        <WeekPicker />
-        <ul className="weekly-summary">
-          {Object.values(PEOPLE).map((p) => (
-            <li key={p.id}>
-              <span className="eyebrow">{p.label}</span>
-              <span>{schedule[p.id].weeks[week].map((t) => t.text).join(' · ') || 'Nothing scheduled'}</span>
+        <h2 className="home-block__title">The Week</h2>
+        <ul className="week-list">
+          {WEEK_ORDER.map((d) => (
+            <li key={d} className={d === todayName ? 'is-today' : undefined}>
+              <span className="swatch" style={{ background: DAY_THEMES[d].color }} />
+              <span className="week-list__day">{d}</span>
+              <span className="week-list__name">{DAY_THEMES[d].name}</span>
             </li>
           ))}
         </ul>
+      </section>
+
+      <section className="home-block">
+        <h2 className="home-block__title">Monthly Deep Clean</h2>
+        <p className="home-block__note">One a month on each of the first four Saturdays. The current one is pinned all week.</p>
+        <ul className="week-list">
+          {[1, 2, 3, 4].map((w) => (
+            <li key={w} className={w === week ? 'is-today' : undefined}>
+              <span className="swatch" style={{ background: DEEP_CLEAN[w].color }} />
+              <span className="week-list__day">Week {w}</span>
+              <span className="week-list__name">{DEEP_CLEAN[w].name}</span>
+            </li>
+          ))}
+        </ul>
+        {!week && <p className="fine-print">This is a 5th-Saturday week, so it's free for catching up.</p>}
       </section>
 
       <section className="home-block">
@@ -58,7 +80,7 @@ export default function HomePage() {
             </li>
           ))}
         </ol>
-        <p className="fine-print">Daily check-offs reset at midnight and weekly ones on Monday. Everything is saved on this phone only.</p>
+        <p className="fine-print">Daily check-offs reset at midnight and deep-clean ones on Monday. Everything is saved on this phone only.</p>
       </section>
 
       <section className="home-block">

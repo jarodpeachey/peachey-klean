@@ -16,21 +16,20 @@ export function weekStart(date) {
   return d;
 }
 
-// A fixed Monday everything rotates from.
-const ROTATION_EPOCH = new Date(2024, 0, 1);
-
-function weeksSinceEpoch(date) {
-  return Math.round((weekStart(date) - ROTATION_EPOCH) / (7 * DAY_MS));
+/** The Saturday of the week (Mon–Sun) containing date. */
+export function saturdayOf(date) {
+  const d = weekStart(date);
+  d.setDate(d.getDate() + 5);
+  return d;
 }
 
-/** Which of the 4 weekly chores is active (1-4). offset lets the user re-align it. */
-export function rotationWeek(date, offset = 0) {
-  return ((((weeksSinceEpoch(date) + offset) % 4) + 4) % 4) + 1;
-}
-
-/** The offset that makes `wanted` (1-4) the current week. */
-export function offsetFor(date, wanted) {
-  return ((((wanted - 1 - weeksSinceEpoch(date)) % 4) + 4) % 4);
+/**
+ * Which monthly deep clean (1-4) belongs to this week, based on its Saturday:
+ * 1st Saturday of the month → 1 … 4th → 4. A 5th Saturday returns null (catch-up week).
+ */
+export function deepCleanWeek(date) {
+  const n = Math.ceil(saturdayOf(date).getDate() / 7);
+  return n <= 4 ? n : null;
 }
 
 export function formatLongDate(date) {

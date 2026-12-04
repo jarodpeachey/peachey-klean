@@ -1,6 +1,7 @@
 import { parseCsv, toCsv } from './csv';
-import { DAY_NAMES } from './dates';
+import { DAY_NAMES, saturdayOf } from './dates';
 import { PERSON_IDS } from '../data/people';
+import { DAY_THEMES, DEEP_CLEAN } from '../data/days';
 
 const emptyPerson = () => ({
   everyday: [],
@@ -32,7 +33,7 @@ const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g
 /**
  * CSV columns: person, section, task
  *   person:  wife | husband | both
- *   section: Everyday | Monday…Friday | Week 1…Week 4
+ *   section: Everyday | Monday…Sunday | Week 1…Week 4 (monthly deep clean)
  */
 export function parseSchedule(text) {
   const rows = parseCsv(text || '');
@@ -72,7 +73,7 @@ export function parseSchedule(text) {
       for (let n = 2; seen.has(id); n++) id = `${p}:${key}:${slug(task)}-${n}`;
       seen.add(id);
 
-      const item = { id, text: task };
+      const item = { id, text: task, shared: people.length > 1 };
       const target = schedule[p];
       if (section.type === 'everyday') target.everyday.push(item);
       else if (section.type === 'day') target.days[section.day].push(item);
@@ -88,32 +89,42 @@ export function scheduleToCsv(schedule) {
   const rows = [['person', 'section', 'task']];
   for (const p of PERSON_IDS) {
     const s = schedule[p];
-    s.everyday.forEach((t) => rows.push([p, 'Everyday', t.text]));
-    DAY_NAMES.forEach((d) => s.days[d].forEach((t) => rows.push([p, d, t.text])));
-    [1, 2, 3, 4].forEach((w) => s.weeks[w].forEach((t) => rows.push([p, `Week ${w}`, t.text])));
+    // "both" tasks are stored per person; write them once.
+    const add = (section) => (t) => {
+      if (!t.shared) rows.push([p, section, t.text]);
+      else if (p === PERSON_IDS[0]) rows.push(['both', section, t.text]);
+    };
+    s.everyday.forEach(add('Everyday'));
+    DAY_NAMES.forEach((d) => s.days[d].forEach(add(d)));
+    [1, 2, 3, 4].forEach((w) => s.weeks[w].forEach(add(`Week ${w}`)));
   }
   return toCsv(rows);
 }
 
-/** Ordered sections for one person on one date: weekly (pinned) → every day → today. */
+/** Ordered sections for one person on one date: monthly deep clean (pinned) → every day → today. */
 export function buildSections(personSchedule, date, week) {
   const today = DAY_NAMES[date.getDay()];
-  const weekend = date.getDay() === 0 || date.getDay() === 6;
+  const theme = DAY_THEMES[today];
+  const deep = week ? DEEP_CLEAN[week] : null;
+  const sat = saturdayOf(date).toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
   return [
     {
-      key: 'weekly',
+      key: 'deep',
       scope: 'week',
       pinned: true,
-      eyebrow: `Pinned · Week ${week} of 4`,
-      title: 'This Week',
-      note: 'Whenever it suits you before Sunday.',
-      tasks: personSchedule.weeks[week],
-      emptyText: 'No weekly project this week.',
+      eyebrow: deep ? `Pinned · Monthly Deep Clean · Week ${week}` : 'Pinned · Monthly Deep Clean',
+      title: deep ? deep.name : 'Catch-up Week',
+      note: deep
+        ? `Planned for Saturday, ${sat}. Move bigger tasks to any day this week.`
+        : 'Fifth Saturday this month, so no deep clean is scheduled.',
+      color: deep?.color,
+      tasks: week ? personSchedule.weeks[week] : [],
+      emptyText: 'Finish anything you moved, or take the time off.',
     },
     {
       key: 'everyday',
       scope: 'day',
-      eyebrow: 'The Daily Ritual',
+      eyebrow: 'Daily Responsibilities',
       title: 'Every Day',
       tasks: personSchedule.everyday,
       emptyText: 'Nothing here yet.',
@@ -121,10 +132,12 @@ export function buildSections(personSchedule, date, week) {
     {
       key: 'today',
       scope: 'day',
-      eyebrow: 'On the Agenda',
-      title: today,
+      eyebrow: today,
+      title: theme?.name ?? today,
+      note: theme?.time ? `Time goal: ${theme.time}` : undefined,
+      color: theme?.color,
       tasks: personSchedule.days[today],
-      emptyText: weekend ? 'The weekend is yours. Rest well.' : `Nothing extra on ${today}s.`,
+      emptyText: `Nothing extra on ${today}s.`,
     },
   ];
 }

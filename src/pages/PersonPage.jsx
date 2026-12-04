@@ -13,8 +13,8 @@ export default function PersonPage({ person }) {
       <header className="page-head">
         <p className="eyebrow">{formatLongDate(now)}</p>
         <h1 className="page-head__title">{person.title}</h1>
-        <ProgressBar done={done} total={total} label={`${person.label} progress`} />
-        {total > 0 && done === total && <p className="page-head__done">Everything's done. Enjoy your evening.</p>}
+        <ProgressBar done={done} total={total} suffix="today" label={`${person.label} progress today`} />
+        {total > 0 && done === total && <p className="page-head__done">Today's list is done. Enjoy your evening.</p>}
       </header>
 
       {sections.map((s) => (

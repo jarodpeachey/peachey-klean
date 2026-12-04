@@ -1,28 +1,182 @@
 person,section,task
 wife,Everyday,Make the bed
-wife,Everyday,Wipe kitchen counters & stovetop
-wife,Everyday,10-minute living room reset
-wife,Monday,Wipe bathroom sink & mirror
-wife,Monday,Water the plants
-wife,Tuesday,Dust living room surfaces
-wife,Wednesday,Change hand towels & kitchen towels
-wife,Wednesday,Clean out fridge leftovers
-wife,Thursday,Wipe down bathroom counters & toilet
-wife,Friday,Fresh flowers / reset the coffee table
-wife,Week 1,Wash bed sheets & pillowcases
-wife,Week 2,Deep clean the fridge & pantry
-wife,Week 3,Declutter one closet or drawer
-wife,Week 4,Wipe cabinet fronts & baseboards
-husband,Everyday,Dishes done & sink empty before bed
-husband,Everyday,Take out trash & recycling if full
-husband,Everyday,Put away shoes / bags / mail
-husband,Monday,Vacuum living room
-husband,Tuesday,Clean the shower & tub
-husband,Wednesday,Vacuum bedroom & kitchen
-husband,Thursday,Mop kitchen & bathroom floors
-husband,Friday,Take out all trash & recycling
-husband,Friday,Wipe down microwave & appliances
-husband,Week 1,Clean the oven & stovetop grates
-husband,Week 2,Wash windows & mirrors
-husband,Week 3,Vacuum couch & flip cushions
-husband,Week 4,Clean out the car / entryway
+wife,Everyday,Put dirty clothes in the hamper
+wife,Everyday,Wipe bathroom countertop
+wife,Everyday,Wipe bathroom sink
+wife,Everyday,Put away makeup and skincare products
+wife,Everyday,Put away hair products and tools
+wife,Everyday,Arrange living room pillows
+wife,Everyday,Fold living room blankets
+wife,Everyday,Put away miscellaneous household clutter
+husband,Everyday,Wash dishes or load dishwasher
+husband,Everyday,Empty dishwasher when clean
+husband,Everyday,Wipe kitchen countertops
+husband,Everyday,Wipe stovetop
+husband,Everyday,Wipe dining surfaces
+husband,Everyday,Check household trash
+husband,Everyday,Take out trash when full
+husband,Everyday,Replace trash bags
+husband,Everyday,Put away kitchen clutter
+both,Everyday,Put away personal belongings
+both,Everyday,Hang up towels after use
+both,Everyday,Clean up personal messes
+both,Everyday,Put away shoes and bags
+both,Everyday,Put dirty dishes in the sink or dishwasher
+both,Everyday,Clean up spills immediately
+wife,Monday,Dust nightstands
+wife,Monday,Dust dresser
+wife,Monday,Wipe headboard
+wife,Monday,Dust bedroom surfaces
+wife,Monday,Clean bedroom mirror
+wife,Monday,Put away clothes and shoes
+wife,Monday,Organize nightstands
+wife,Monday,Declutter dresser surface
+husband,Monday,Vacuum bedroom floor
+husband,Monday,Vacuum accessible areas underneath bed
+husband,Monday,Empty bedroom trash
+husband,Monday,Start shared laundry if needed
+husband,Monday,Transfer laundry to dryer
+husband,Monday,Fold shared laundry
+husband,Monday,Put away shared laundry
+wife,Tuesday,Clean bathroom mirror
+wife,Tuesday,Scrub bathroom sink
+wife,Tuesday,Clean bathroom faucet
+wife,Tuesday,Disinfect bathroom countertop
+wife,Tuesday,Wipe vanity cabinet handles
+wife,Tuesday,Organize bathroom products
+wife,Tuesday,Replace hand towels
+wife,Tuesday,Restock toilet paper
+wife,Tuesday,Refill hand soap
+husband,Tuesday,Scrub inside toilet bowl
+husband,Tuesday,Disinfect toilet seat and lid
+husband,Tuesday,Disinfect toilet handle
+husband,Tuesday,Clean toilet exterior
+husband,Tuesday,Clean around toilet base
+husband,Tuesday,Scrub shower or bathtub
+husband,Tuesday,Clean shower fixtures
+husband,Tuesday,Remove hair from shower drain
+husband,Tuesday,Empty bathroom trash
+husband,Tuesday,Sweep bathroom floor
+husband,Tuesday,Mop bathroom floor
+wife,Wednesday,Clean microwave interior
+wife,Wednesday,Clean microwave exterior
+wife,Wednesday,Wipe refrigerator handles
+wife,Wednesday,Wipe refrigerator exterior
+wife,Wednesday,Check refrigerator for expired food
+wife,Wednesday,Wipe small kitchen appliances
+wife,Wednesday,Clean coffee station
+wife,Wednesday,Organize kitchen countertops
+husband,Wednesday,Wipe cabinet fronts
+husband,Wednesday,Wipe cabinet handles
+husband,Wednesday,Clean kitchen backsplash
+husband,Wednesday,Scrub kitchen sink
+husband,Wednesday,Clean kitchen faucet
+husband,Wednesday,Deep-clean stovetop
+husband,Wednesday,Sweep kitchen floor
+husband,Wednesday,Mop kitchen floor
+husband,Wednesday,Replace kitchen trash bag if needed
+wife,Thursday,Dust TV stand
+wife,Thursday,Dust shelves
+wife,Thursday,Dust coffee table
+wife,Thursday,Dust side tables
+wife,Thursday,Clean remote controls
+wife,Thursday,Clean glass surfaces
+wife,Thursday,Organize throw blankets
+wife,Thursday,Arrange decorative pillows
+wife,Thursday,Put away miscellaneous clutter
+husband,Thursday,Vacuum living room floor
+husband,Thursday,Vacuum area rugs
+husband,Thursday,Vacuum couch cushions
+husband,Thursday,Vacuum beneath couch cushions
+husband,Thursday,Remove hair and debris from furniture
+husband,Thursday,Vacuum underneath accessible furniture
+husband,Thursday,Wipe door handles
+husband,Thursday,Spot-clean visible floor marks
+wife,Friday,Wash personal laundry if needed
+wife,Friday,Fold remaining laundry
+wife,Friday,Put away clean clothing
+wife,Friday,Clear bedroom clutter
+wife,Friday,Clear living room clutter
+wife,Friday,Organize work belongings
+wife,Friday,Reset personal spaces
+husband,Friday,Empty household trash cans as needed
+husband,Friday,Take out recycling
+husband,Friday,Wipe trash can lids
+husband,Friday,Clean around trash cans
+husband,Friday,Declutter kitchen surfaces
+husband,Friday,Organize cleaning supplies
+wife,Saturday,Strip bed sheets
+wife,Saturday,Remove pillowcases
+wife,Saturday,Wash bedding
+wife,Saturday,Wash bathroom towels
+wife,Saturday,Wash bath mats
+wife,Saturday,Put fresh sheets on bed
+wife,Saturday,Fold personal laundry
+wife,Saturday,Put away personal laundry
+husband,Saturday,Vacuum bedroom
+husband,Saturday,Vacuum living room
+husband,Saturday,Sweep kitchen
+husband,Saturday,Sweep bathroom
+husband,Saturday,Mop all hard floors
+husband,Saturday,Clean floor corners and edges
+husband,Saturday,Help finish bedding and towel laundry
+husband,Saturday,Fold personal laundry
+husband,Saturday,Put away personal laundry
+wife,Sunday,Prepare work outfits
+wife,Sunday,Organize work bag
+wife,Sunday,Check personal laundry needs
+wife,Sunday,Reset bedside table
+wife,Sunday,Prepare personal belongings for Monday
+husband,Sunday,Check cleaning supplies
+husband,Sunday,Check household essentials
+husband,Sunday,Check kitchen trash
+husband,Sunday,Reset kitchen for Monday
+husband,Sunday,Put away miscellaneous household items
+wife,Week 1,Deep-clean refrigerator shelves
+wife,Week 1,Remove and wash refrigerator drawers
+wife,Week 1,Organize refrigerator contents
+wife,Week 1,Organize pantry
+wife,Week 1,Check pantry expiration dates
+wife,Week 1,Clean and organize utensil drawer
+husband,Week 1,Deep-clean oven
+husband,Week 1,Clean oven racks
+husband,Week 1,Clean range hood
+husband,Week 1,Clean range hood filter
+husband,Week 1,Clean dishwasher filter
+husband,Week 1,Wipe kitchen baseboards
+wife,Week 2,"Wash shower curtain, if washable"
+wife,Week 2,Clean shower curtain liner
+wife,Week 2,Organize bathroom drawers
+wife,Week 2,Clean makeup brushes
+wife,Week 2,Declutter expired toiletries
+wife,Week 2,Organize bathroom storage
+husband,Week 2,Deep-clean shower grout
+husband,Week 2,Scrub shower walls
+husband,Week 2,Remove mineral buildup from fixtures
+husband,Week 2,Deep-clean behind toilet
+husband,Week 2,Deep-clean around toilet base
+husband,Week 2,Wipe bathroom baseboards
+wife,Week 3,Organize closet
+wife,Week 3,Declutter dresser drawers
+wife,Week 3,Organize clothing and shoes
+wife,Week 3,Wash mattress protector
+wife,Week 3,Dust lamps
+wife,Week 3,Dust decorative items
+husband,Week 3,Vacuum mattress
+husband,Week 3,Thoroughly vacuum underneath bed
+husband,Week 3,Dust ceiling fan
+husband,Week 3,Wipe bedroom baseboards
+husband,Week 3,Clean behind accessible bedroom furniture
+husband,Week 3,Dust bedroom air vents
+wife,Week 4,Dust blinds
+wife,Week 4,Wipe windowsills
+wife,Week 4,Clean interior windows
+wife,Week 4,Wash throw blankets
+wife,Week 4,Wash removable decorative pillow covers
+wife,Week 4,Declutter unnecessary household items
+husband,Week 4,Safely move accessible furniture
+husband,Week 4,Vacuum underneath furniture
+husband,Week 4,Wipe living room baseboards
+husband,Week 4,Dust household air vents
+husband,Week 4,Wash household trash cans
+husband,Week 4,Dust living room ceiling fan

@@ -3,12 +3,15 @@ import TaskItem from './TaskItem';
 
 export default function TaskSection({ section }) {
   const { isChecked, toggle } = useAppState();
-  const { eyebrow, title, note, tasks, scope, pinned, emptyText } = section;
+  const { eyebrow, title, note, tasks, scope, pinned, emptyText, color } = section;
   const done = tasks.filter((t) => isChecked(scope, t.id)).length;
   const complete = tasks.length > 0 && done === tasks.length;
 
   return (
-    <section className={`section${pinned ? ' section--pinned' : ''}${complete ? ' is-complete' : ''}`}>
+    <section
+      className={`section${pinned ? ' section--pinned' : ''}${color ? ' section--tinted' : ''}${complete ? ' is-complete' : ''}`}
+      style={color ? { '--tint': color } : undefined}
+    >
       <header className="section__head">
         <div>
           <p className="eyebrow">{eyebrow}</p>

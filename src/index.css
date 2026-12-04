@@ -4,7 +4,7 @@
   --bg: #f7f5f0;
   --surface: #ede9e1;
   --line: #d9cbb9;
-  --accent: #bfc6b4;
+  --accent: #bfc6b5;
   --accent-strong: #8f9a84;
   --ink: #2f2b27;
   --muted: #8a8075;
@@ -169,35 +169,6 @@ button { font: inherit; color: inherit; }
 }
 .person-card[data-theme='husband'] .person-card__title { font-size: 1.25rem; }
 
-.week-picker { margin-bottom: 14px; }
-.week-picker__label { display: block; font-size: 0.85rem; color: var(--muted); margin-bottom: 8px; }
-.week-picker__options { display: flex; gap: 8px; flex-wrap: wrap; }
-
-.chip {
-  border: 1px solid var(--line);
-  background: transparent;
-  border-radius: 999px;
-  padding: 7px 14px;
-  font-size: 0.82rem;
-  cursor: pointer;
-}
-.chip.is-active { background: var(--accent); border-color: var(--accent); }
-
-.weekly-summary {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  border-top: 1px solid var(--line);
-}
-.weekly-summary li {
-  display: grid;
-  grid-template-columns: 88px 1fr;
-  gap: 12px;
-  align-items: baseline;
-  padding: 12px 0;
-  border-bottom: 1px solid var(--line);
-  font-size: 0.95rem;
-}
 
 .principles { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
 .principles li { display: grid; grid-template-columns: 40px 1fr; gap: 10px; }
@@ -206,6 +177,24 @@ button { font: inherit; color: inherit; }
 .principles p { font-size: 0.9rem; color: var(--muted); }
 
 .fine-print { margin-top: 18px; font-size: 0.8rem; color: var(--muted); }
+
+.home-block__note { font-size: 0.88rem; color: var(--muted); margin: -6px 0 16px; }
+
+.week-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.week-list li {
+  display: grid;
+  grid-template-columns: 14px 92px 1fr;
+  gap: 12px;
+  align-items: center;
+  padding: 11px 8px;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.95rem;
+}
+.week-list li.is-today { background: var(--surface); font-weight: 500; }
+.week-list__day { font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
+.swatch { width: 12px; height: 12px; border-radius: 50%; }
+
+.person-card__deep { font-size: 0.75rem; color: var(--muted); margin-top: 2px; }
 
 /* ───────── Settings ───────── */
 .settings {
@@ -344,15 +333,36 @@ button { font: inherit; color: inherit; }
   transform: scale(0.6);
   transition: opacity 0.15s ease, transform 0.15s ease;
 }
-.task__text { font-size: 1rem; transition: color 0.2s ease; }
+.task__text { font-size: 1rem; line-height: 1.35; transition: color 0.2s ease; }
 .task.is-done .task__box { background: var(--accent-strong); }
 .task.is-done .task__box svg { opacity: 1; transform: scale(1); }
 .task.is-done .task__text { color: var(--muted); text-decoration: line-through; text-decoration-color: var(--line); }
 .task__input:focus-visible + .task__box { outline: 2px solid var(--accent-strong); outline-offset: 3px; }
 
+/* Day / deep-clean colour tint (wife theme) */
+.section--tinted {
+  background: color-mix(in srgb, var(--tint) 28%, var(--bg));
+  border-color: color-mix(in srgb, var(--tint) 80%, transparent);
+}
+.section--pinned.section--tinted { background: color-mix(in srgb, var(--tint) 45%, var(--bg)); border-color: var(--tint); }
+
+.task__tag {
+  margin-left: auto;
+  flex: none;
+  font-size: 0.62rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  border: 1px solid var(--line);
+  border-radius: 99px;
+  padding: 2px 8px;
+}
+
 /* ───────── Husband specifics: hard edges, high contrast ───────── */
 [data-theme='husband'] .section,
 [data-theme='husband'] .person-card { border-color: var(--line); }
+[data-theme='husband'] .section--tinted { background: var(--surface); }
+[data-theme='husband'] .task__tag { border-radius: 0; font-family: var(--font-num); }
 [data-theme='husband'] .section--pinned { background: #ffffff; color: #000000; --muted: #555555; --accent-strong: #000000; --on-accent: #ffffff; --line: #000000; }
 [data-theme='husband'] .section__title { font-size: 1.4rem; }
 [data-theme='husband'] .task + .task { border-top-color: #2a2a2a; }
