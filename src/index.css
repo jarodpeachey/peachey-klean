@@ -88,7 +88,7 @@ button { font: inherit; color: inherit; }
 }
 .masthead__title { margin: 0; line-height: 0; }
 .masthead__date { text-align: right; margin-top: 4px; }
-.masthead__logo { display: block; width: 100%; max-width: 420px; height: auto; margin: 0 auto; }
+.masthead__logo { display: block; width: 100%; max-width: 340px; height: auto; margin: 0 auto; }
 
 .home-block { margin-bottom: 36px; }
 .home-block__title {
