@@ -28,7 +28,7 @@ export default function ScheduleSettings() {
   function onExport() {
     const blob = new Blob([scheduleToCsv(schedule)], { type: 'text/csv' });
     const url = URL.createObjectURL(blob);
-    const a = Object.assign(document.createElement('a'), { href: url, download: 'home-edit-schedule.csv' });
+    const a = Object.assign(document.createElement('a'), { href: url, download: 'peachey-klean-schedule.csv' });
     a.click();
     URL.revokeObjectURL(url);
   }

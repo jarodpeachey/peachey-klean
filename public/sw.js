@@ -1,5 +1,5 @@
 // Network-first service worker: always tries fresh files, falls back to cache offline.
-const CACHE = 'home-edit-v1';
+const CACHE = 'peachey-klean-v1';
 
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => e.waitUntil(self.clients.claim()));

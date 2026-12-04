@@ -1,4 +1,4 @@
-# The Home Edit — The Adulting Club
+# Peachey Klean
 
 A cleaning to-do app for two people that you can add to your phone's home screen. React + Vite, with no backend.
 Check-offs are saved in the phone's `localStorage`.
@@ -55,3 +55,12 @@ That override is saved on that phone, and *Reset* removes it.
 - The monthly deep clean follows the calendar: the week containing the 1st Saturday of the month gets Week 1 (Kitchen), the 2nd Saturday Week 2, and so on.
   It stays pinned all week (Mon–Sun), so big jobs can move to another day. Its check-offs clear on Monday.
   A week with a 5th Saturday has no deep clean and is free for catching up.
+
+## Changing the logo / app icon
+
+The logo files live in `public/brand/` (peach and sage, icon and full logo). The app icon is currently peach. To switch to sage:
+`cp public/brand/icon-sage.svg public/icon.svg && npm run icons`
+
+1. Replace `public/icon.svg` with your logo. Make it square, with the mark inside the middle ~80% so phones don't clip the corners.
+2. Run `npm run icons` to regenerate the PNGs phones use (`apple-touch-icon.png`, `icon-192.png`, `icon-512.png`).
+3. Commit and push. Phones that already added the app may need it removed and re-added to show the new icon.

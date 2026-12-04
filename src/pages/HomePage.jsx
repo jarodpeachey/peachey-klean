@@ -23,14 +23,14 @@ export default function HomePage() {
 
   return (
     <main className="page page--home">
-      <EveningCheck />
-
       <header className="masthead">
-        <p className="eyebrow">{formatLongDate(now)}</p>
-        <h1 className="masthead__title">Peachey Klean</h1>
-        <p className="masthead__sub">A Cleaning Checklist</p>
-        <p className="masthead__lede">Because you deserve a place that feels like home.</p>
+        <h1 className="masthead__title">
+          <img className="masthead__logo" src={`${import.meta.env.BASE_URL}brand/logo-peach.svg`} alt="Peachey Klean" />
+        </h1>
+        <p className="eyebrow masthead__date">{formatLongDate(now)}</p>
       </header>
+
+      <EveningCheck />
 
       <section className="home-block">
         <p className="eyebrow">Today</p>
