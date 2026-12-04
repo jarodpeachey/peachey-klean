@@ -25,7 +25,7 @@ export default function HomePage() {
     <main className="page page--home">
       <header className="masthead">
         <h1 className="masthead__title">
-          <img className="masthead__logo" src={`${import.meta.env.BASE_URL}brand/logo-peach.svg`} alt="Peachey Klean" />
+          <img className="masthead__logo" src={`${import.meta.env.BASE_URL}brand/logo-sage.svg`} alt="Peachey Klean" />
         </h1>
         <p className="eyebrow masthead__date">{formatLongDate(now)}</p>
       </header>

@@ -58,8 +58,8 @@ That override is saved on that phone, and *Reset* removes it.
 
 ## Changing the logo / app icon
 
-The logo files live in `public/brand/` (peach and sage, icon and full logo). The app icon is currently peach. To switch to sage:
-`cp public/brand/icon-sage.svg public/icon.svg && npm run icons`
+The logo files live in `public/brand/` (peach and sage, icon and full logo). The app icon is currently sage. To switch to peach:
+`cp public/brand/icon-peach.svg public/icon.svg && npm run icons`
 
 1. Replace `public/icon.svg` with your logo. Make it square, with the mark inside the middle ~80% so phones don't clip the corners.
 2. Run `npm run icons` to regenerate the PNGs phones use (`apple-touch-icon.png`, `icon-192.png`, `icon-512.png`).
