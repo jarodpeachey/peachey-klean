@@ -6,12 +6,12 @@ import HomePage from './pages/HomePage';
 import PersonPage from './pages/PersonPage';
 import BottomNav from './components/BottomNav';
 
-const THEME_COLORS = { wife: '#F7F5F0', husband: '#0A0A0A' };
+const THEME_COLORS = { light: '#F7F5F0', dark: '#0B0B0B' };
 
 export default function App() {
   const route = useRoute();
   const person = PEOPLE[route];
-  const theme = person?.theme ?? 'wife';
+  const theme = person?.theme ?? 'light';
 
   useEffect(() => {
     document.documentElement.dataset.theme = theme;

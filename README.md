@@ -25,7 +25,7 @@ Each phone keeps its own check-offs.
 | What | File |
 | --- | --- |
 | Built-in (hardcoded) schedule | `src/data/schedule.csv` |
-| Tab names (Wife / Husband) | `src/data/people.js` |
+| Names and themes (Alexandria / Jarod) | `src/data/people.js` |
 | Colours, fonts, both themes | `src/index.css` (top of file) |
 | Home page | `src/pages/HomePage.jsx` |
 | Person to-do page | `src/pages/PersonPage.jsx` |
@@ -37,13 +37,13 @@ Each phone keeps its own check-offs.
 
 ```csv
 person,section,task
-wife,Everyday,Make the bed
-husband,Monday,Vacuum living room
+alexandria,Everyday,Make the bed
+jarod,Monday,Vacuum living room
 both,Friday,Take out the trash
-wife,Week 1,Wash bed sheets
+alexandria,Week 1,Wash bed sheets
 ```
 
-- **person**: `wife`, `husband`, or `both`
+- **person**: `alexandria`, `jarod`, or `both` (`wife` / `husband` also work)
 - **section**: `Everyday`, `Monday` to `Sunday`, or `Week 1` to `Week 4` (the monthly deep clean)
 
 To change the built-in schedule, replace `src/data/schedule.csv` and rebuild. To change it on one phone only, use **Import CSV** on the Home page.

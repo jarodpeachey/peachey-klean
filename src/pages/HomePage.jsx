@@ -4,13 +4,15 @@ import { DAY_THEMES, DEEP_CLEAN } from '../data/days';
 import { DAY_NAMES, formatLongDate } from '../lib/dates';
 import PersonCard from '../components/PersonCard';
 import ScheduleSettings from '../components/ScheduleSettings';
+import EveningCheck from '../components/EveningCheck';
+import Reminders from '../components/Reminders';
 
 const WEEK_ORDER = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
 
 const PRINCIPLES = [
   { n: '01', title: 'A little, daily', body: 'Small resets every day so a big mess never builds up.' },
-  { n: '02', title: 'One room a weekday', body: '15–20 minutes each on one room, so no evening gets heavy.' },
-  { n: '03', title: 'Saturday refresh', body: 'Bedding, towels and floors, plus one monthly deep clean. Big jobs can move to another day.' },
+  { n: '02', title: 'One room each weekday', body: '15-20 minutes each on one room' },
+  { n: '03', title: 'Saturday refresh', body: 'One monthly deep clean each week.' },
   { n: '04', title: 'A slow Sunday', body: 'Five to ten minutes to get ready for Monday, then rest.' },
 ];
 
@@ -21,11 +23,13 @@ export default function HomePage() {
 
   return (
     <main className="page page--home">
+      <EveningCheck />
+
       <header className="masthead">
         <p className="eyebrow">{formatLongDate(now)}</p>
-        <h1 className="masthead__title">The Home Edit</h1>
-        <p className="masthead__sub">The Adulting Club</p>
-        <p className="masthead__lede">A calm home, kept a little at a time, so evenings and weekends stay yours.</p>
+        <h1 className="masthead__title">Peachey Klean</h1>
+        <p className="masthead__sub">A Cleaning Checklist</p>
+        <p className="masthead__lede">Because you deserve a place that feels like home.</p>
       </header>
 
       <section className="home-block">
@@ -37,6 +41,7 @@ export default function HomePage() {
             <PersonCard key={p.id} person={p} />
           ))}
         </div>
+        <Reminders />
       </section>
 
       <section className="home-block">

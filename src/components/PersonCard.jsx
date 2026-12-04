@@ -7,8 +7,8 @@ export default function PersonCard({ person }) {
   const left = total - done;
   return (
     <a className="person-card" data-theme={person.theme} href={href(person.id)}>
-      <p className="eyebrow">{person.label}</p>
-      <h3 className="person-card__title">{person.title}</h3>
+      <p className="eyebrow">Today's list</p>
+      <h3 className="person-card__title">{person.label}</h3>
       <p className="person-card__status">{left === 0 ? 'All caught up.' : `${left} left today`}</p>
       <ProgressBar done={done} total={total} label={`${person.label} progress today`} />
       {deep.total > 0 && (

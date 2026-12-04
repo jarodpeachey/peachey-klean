@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 
 const read = () => window.location.hash.replace(/^#\/?/, '') || 'home';
 
-/** Tiny hash router: #/ → home, #/wife, #/husband */
+/** Tiny hash router: #/ → home, #/alexandria, #/jarod */
 export function useRoute() {
   const [route, setRoute] = useState(read);
   useEffect(() => {

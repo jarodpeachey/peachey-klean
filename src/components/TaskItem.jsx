@@ -9,7 +9,6 @@ export default function TaskItem({ task, checked, onToggle }) {
           </svg>
         </span>
         <span className="task__text">{task.text}</span>
-        {task.shared && <span className="task__tag">Both</span>}
       </label>
     </li>
   );

@@ -75,12 +75,12 @@ export default function ScheduleSettings() {
         <summary>CSV format</summary>
         <p>Three columns with a header row. Tip: download the current CSV, edit it, then import it back.</p>
         <pre>{`person,section,task
-wife,Everyday,Make the bed
-husband,Monday,Vacuum living room
-both,Friday,Take out the trash
-wife,Week 1,Wash bed sheets`}</pre>
+alexandria,Everyday,Make the bed
+jarod,Monday,Vacuum living room
+both,Everyday,Hang up towels after use
+alexandria,Week 1,Wash bed sheets`}</pre>
         <ul>
-          <li><b>person</b>: wife, husband, or both</li>
+          <li><b>person</b>: alexandria, jarod, or both (both = a shared reminder, not a checkbox)</li>
           <li><b>section</b>: Everyday, Monday to Friday, or Week 1 to Week 4</li>
           <li><b>task</b>: the text to show (use quotes if it contains a comma)</li>
         </ul>

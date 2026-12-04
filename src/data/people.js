@@ -1,7 +1,7 @@
-// The two tabs. Rename labels here.
+// The two people (tabs). id is used in the URL (#/alexandria) and the CSV person column.
 export const PEOPLE = {
-  wife: { id: 'wife', label: 'Wife', title: 'Her Edit', theme: 'wife' },
-  husband: { id: 'husband', label: 'Husband', title: 'His Edit', theme: 'husband' },
+  alexandria: { id: 'alexandria', label: 'Alexandria', theme: 'light' },
+  jarod: { id: 'jarod', label: 'Jarod', theme: 'dark' },
 };
 
 export const PERSON_IDS = Object.keys(PEOPLE);

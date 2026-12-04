@@ -1,182 +1,182 @@
 person,section,task
-wife,Everyday,Make the bed
-wife,Everyday,Put dirty clothes in the hamper
-wife,Everyday,Wipe bathroom countertop
-wife,Everyday,Wipe bathroom sink
-wife,Everyday,Put away makeup and skincare products
-wife,Everyday,Put away hair products and tools
-wife,Everyday,Arrange living room pillows
-wife,Everyday,Fold living room blankets
-wife,Everyday,Put away miscellaneous household clutter
-husband,Everyday,Wash dishes or load dishwasher
-husband,Everyday,Empty dishwasher when clean
-husband,Everyday,Wipe kitchen countertops
-husband,Everyday,Wipe stovetop
-husband,Everyday,Wipe dining surfaces
-husband,Everyday,Check household trash
-husband,Everyday,Take out trash when full
-husband,Everyday,Replace trash bags
-husband,Everyday,Put away kitchen clutter
+alexandria,Everyday,Make the bed
+alexandria,Everyday,Put dirty clothes in the hamper
+alexandria,Everyday,Wipe bathroom countertop
+alexandria,Everyday,Wipe bathroom sink
+alexandria,Everyday,Put away makeup and skincare products
+alexandria,Everyday,Put away hair products and tools
+alexandria,Everyday,Arrange living room pillows
+alexandria,Everyday,Fold living room blankets
+alexandria,Everyday,Put away miscellaneous household clutter
+jarod,Everyday,Wash dishes or load dishwasher
+jarod,Everyday,Empty dishwasher when clean
+jarod,Everyday,Wipe kitchen countertops
+jarod,Everyday,Wipe stovetop
+jarod,Everyday,Wipe dining surfaces
+jarod,Everyday,Check household trash
+jarod,Everyday,Take out trash when full
+jarod,Everyday,Replace trash bags
+jarod,Everyday,Put away kitchen clutter
 both,Everyday,Put away personal belongings
 both,Everyday,Hang up towels after use
 both,Everyday,Clean up personal messes
 both,Everyday,Put away shoes and bags
 both,Everyday,Put dirty dishes in the sink or dishwasher
 both,Everyday,Clean up spills immediately
-wife,Monday,Dust nightstands
-wife,Monday,Dust dresser
-wife,Monday,Wipe headboard
-wife,Monday,Dust bedroom surfaces
-wife,Monday,Clean bedroom mirror
-wife,Monday,Put away clothes and shoes
-wife,Monday,Organize nightstands
-wife,Monday,Declutter dresser surface
-husband,Monday,Vacuum bedroom floor
-husband,Monday,Vacuum accessible areas underneath bed
-husband,Monday,Empty bedroom trash
-husband,Monday,Start shared laundry if needed
-husband,Monday,Transfer laundry to dryer
-husband,Monday,Fold shared laundry
-husband,Monday,Put away shared laundry
-wife,Tuesday,Clean bathroom mirror
-wife,Tuesday,Scrub bathroom sink
-wife,Tuesday,Clean bathroom faucet
-wife,Tuesday,Disinfect bathroom countertop
-wife,Tuesday,Wipe vanity cabinet handles
-wife,Tuesday,Organize bathroom products
-wife,Tuesday,Replace hand towels
-wife,Tuesday,Restock toilet paper
-wife,Tuesday,Refill hand soap
-husband,Tuesday,Scrub inside toilet bowl
-husband,Tuesday,Disinfect toilet seat and lid
-husband,Tuesday,Disinfect toilet handle
-husband,Tuesday,Clean toilet exterior
-husband,Tuesday,Clean around toilet base
-husband,Tuesday,Scrub shower or bathtub
-husband,Tuesday,Clean shower fixtures
-husband,Tuesday,Remove hair from shower drain
-husband,Tuesday,Empty bathroom trash
-husband,Tuesday,Sweep bathroom floor
-husband,Tuesday,Mop bathroom floor
-wife,Wednesday,Clean microwave interior
-wife,Wednesday,Clean microwave exterior
-wife,Wednesday,Wipe refrigerator handles
-wife,Wednesday,Wipe refrigerator exterior
-wife,Wednesday,Check refrigerator for expired food
-wife,Wednesday,Wipe small kitchen appliances
-wife,Wednesday,Clean coffee station
-wife,Wednesday,Organize kitchen countertops
-husband,Wednesday,Wipe cabinet fronts
-husband,Wednesday,Wipe cabinet handles
-husband,Wednesday,Clean kitchen backsplash
-husband,Wednesday,Scrub kitchen sink
-husband,Wednesday,Clean kitchen faucet
-husband,Wednesday,Deep-clean stovetop
-husband,Wednesday,Sweep kitchen floor
-husband,Wednesday,Mop kitchen floor
-husband,Wednesday,Replace kitchen trash bag if needed
-wife,Thursday,Dust TV stand
-wife,Thursday,Dust shelves
-wife,Thursday,Dust coffee table
-wife,Thursday,Dust side tables
-wife,Thursday,Clean remote controls
-wife,Thursday,Clean glass surfaces
-wife,Thursday,Organize throw blankets
-wife,Thursday,Arrange decorative pillows
-wife,Thursday,Put away miscellaneous clutter
-husband,Thursday,Vacuum living room floor
-husband,Thursday,Vacuum area rugs
-husband,Thursday,Vacuum couch cushions
-husband,Thursday,Vacuum beneath couch cushions
-husband,Thursday,Remove hair and debris from furniture
-husband,Thursday,Vacuum underneath accessible furniture
-husband,Thursday,Wipe door handles
-husband,Thursday,Spot-clean visible floor marks
-wife,Friday,Wash personal laundry if needed
-wife,Friday,Fold remaining laundry
-wife,Friday,Put away clean clothing
-wife,Friday,Clear bedroom clutter
-wife,Friday,Clear living room clutter
-wife,Friday,Organize work belongings
-wife,Friday,Reset personal spaces
-husband,Friday,Empty household trash cans as needed
-husband,Friday,Take out recycling
-husband,Friday,Wipe trash can lids
-husband,Friday,Clean around trash cans
-husband,Friday,Declutter kitchen surfaces
-husband,Friday,Organize cleaning supplies
-wife,Saturday,Strip bed sheets
-wife,Saturday,Remove pillowcases
-wife,Saturday,Wash bedding
-wife,Saturday,Wash bathroom towels
-wife,Saturday,Wash bath mats
-wife,Saturday,Put fresh sheets on bed
-wife,Saturday,Fold personal laundry
-wife,Saturday,Put away personal laundry
-husband,Saturday,Vacuum bedroom
-husband,Saturday,Vacuum living room
-husband,Saturday,Sweep kitchen
-husband,Saturday,Sweep bathroom
-husband,Saturday,Mop all hard floors
-husband,Saturday,Clean floor corners and edges
-husband,Saturday,Help finish bedding and towel laundry
-husband,Saturday,Fold personal laundry
-husband,Saturday,Put away personal laundry
-wife,Sunday,Prepare work outfits
-wife,Sunday,Organize work bag
-wife,Sunday,Check personal laundry needs
-wife,Sunday,Reset bedside table
-wife,Sunday,Prepare personal belongings for Monday
-husband,Sunday,Check cleaning supplies
-husband,Sunday,Check household essentials
-husband,Sunday,Check kitchen trash
-husband,Sunday,Reset kitchen for Monday
-husband,Sunday,Put away miscellaneous household items
-wife,Week 1,Deep-clean refrigerator shelves
-wife,Week 1,Remove and wash refrigerator drawers
-wife,Week 1,Organize refrigerator contents
-wife,Week 1,Organize pantry
-wife,Week 1,Check pantry expiration dates
-wife,Week 1,Clean and organize utensil drawer
-husband,Week 1,Deep-clean oven
-husband,Week 1,Clean oven racks
-husband,Week 1,Clean range hood
-husband,Week 1,Clean range hood filter
-husband,Week 1,Clean dishwasher filter
-husband,Week 1,Wipe kitchen baseboards
-wife,Week 2,"Wash shower curtain, if washable"
-wife,Week 2,Clean shower curtain liner
-wife,Week 2,Organize bathroom drawers
-wife,Week 2,Clean makeup brushes
-wife,Week 2,Declutter expired toiletries
-wife,Week 2,Organize bathroom storage
-husband,Week 2,Deep-clean shower grout
-husband,Week 2,Scrub shower walls
-husband,Week 2,Remove mineral buildup from fixtures
-husband,Week 2,Deep-clean behind toilet
-husband,Week 2,Deep-clean around toilet base
-husband,Week 2,Wipe bathroom baseboards
-wife,Week 3,Organize closet
-wife,Week 3,Declutter dresser drawers
-wife,Week 3,Organize clothing and shoes
-wife,Week 3,Wash mattress protector
-wife,Week 3,Dust lamps
-wife,Week 3,Dust decorative items
-husband,Week 3,Vacuum mattress
-husband,Week 3,Thoroughly vacuum underneath bed
-husband,Week 3,Dust ceiling fan
-husband,Week 3,Wipe bedroom baseboards
-husband,Week 3,Clean behind accessible bedroom furniture
-husband,Week 3,Dust bedroom air vents
-wife,Week 4,Dust blinds
-wife,Week 4,Wipe windowsills
-wife,Week 4,Clean interior windows
-wife,Week 4,Wash throw blankets
-wife,Week 4,Wash removable decorative pillow covers
-wife,Week 4,Declutter unnecessary household items
-husband,Week 4,Safely move accessible furniture
-husband,Week 4,Vacuum underneath furniture
-husband,Week 4,Wipe living room baseboards
-husband,Week 4,Dust household air vents
-husband,Week 4,Wash household trash cans
-husband,Week 4,Dust living room ceiling fan
+alexandria,Monday,Dust nightstands
+alexandria,Monday,Dust dresser
+alexandria,Monday,Wipe headboard
+alexandria,Monday,Dust bedroom surfaces
+alexandria,Monday,Clean bedroom mirror
+alexandria,Monday,Put away clothes and shoes
+alexandria,Monday,Organize nightstands
+alexandria,Monday,Declutter dresser surface
+jarod,Monday,Vacuum bedroom floor
+jarod,Monday,Vacuum accessible areas underneath bed
+jarod,Monday,Empty bedroom trash
+jarod,Monday,Start shared laundry if needed
+jarod,Monday,Transfer laundry to dryer
+jarod,Monday,Fold shared laundry
+jarod,Monday,Put away shared laundry
+alexandria,Tuesday,Clean bathroom mirror
+alexandria,Tuesday,Scrub bathroom sink
+alexandria,Tuesday,Clean bathroom faucet
+alexandria,Tuesday,Disinfect bathroom countertop
+alexandria,Tuesday,Wipe vanity cabinet handles
+alexandria,Tuesday,Organize bathroom products
+alexandria,Tuesday,Replace hand towels
+alexandria,Tuesday,Restock toilet paper
+alexandria,Tuesday,Refill hand soap
+jarod,Tuesday,Scrub inside toilet bowl
+jarod,Tuesday,Disinfect toilet seat and lid
+jarod,Tuesday,Disinfect toilet handle
+jarod,Tuesday,Clean toilet exterior
+jarod,Tuesday,Clean around toilet base
+jarod,Tuesday,Scrub shower or bathtub
+jarod,Tuesday,Clean shower fixtures
+jarod,Tuesday,Remove hair from shower drain
+jarod,Tuesday,Empty bathroom trash
+jarod,Tuesday,Sweep bathroom floor
+jarod,Tuesday,Mop bathroom floor
+alexandria,Wednesday,Clean microwave interior
+alexandria,Wednesday,Clean microwave exterior
+alexandria,Wednesday,Wipe refrigerator handles
+alexandria,Wednesday,Wipe refrigerator exterior
+alexandria,Wednesday,Check refrigerator for expired food
+alexandria,Wednesday,Wipe small kitchen appliances
+alexandria,Wednesday,Clean coffee station
+alexandria,Wednesday,Organize kitchen countertops
+jarod,Wednesday,Wipe cabinet fronts
+jarod,Wednesday,Wipe cabinet handles
+jarod,Wednesday,Clean kitchen backsplash
+jarod,Wednesday,Scrub kitchen sink
+jarod,Wednesday,Clean kitchen faucet
+jarod,Wednesday,Deep-clean stovetop
+jarod,Wednesday,Sweep kitchen floor
+jarod,Wednesday,Mop kitchen floor
+jarod,Wednesday,Replace kitchen trash bag if needed
+alexandria,Thursday,Dust TV stand
+alexandria,Thursday,Dust shelves
+alexandria,Thursday,Dust coffee table
+alexandria,Thursday,Dust side tables
+alexandria,Thursday,Clean remote controls
+alexandria,Thursday,Clean glass surfaces
+alexandria,Thursday,Organize throw blankets
+alexandria,Thursday,Arrange decorative pillows
+alexandria,Thursday,Put away miscellaneous clutter
+jarod,Thursday,Vacuum living room floor
+jarod,Thursday,Vacuum area rugs
+jarod,Thursday,Vacuum couch cushions
+jarod,Thursday,Vacuum beneath couch cushions
+jarod,Thursday,Remove hair and debris from furniture
+jarod,Thursday,Vacuum underneath accessible furniture
+jarod,Thursday,Wipe door handles
+jarod,Thursday,Spot-clean visible floor marks
+alexandria,Friday,Wash personal laundry if needed
+alexandria,Friday,Fold remaining laundry
+alexandria,Friday,Put away clean clothing
+alexandria,Friday,Clear bedroom clutter
+alexandria,Friday,Clear living room clutter
+alexandria,Friday,Organize work belongings
+alexandria,Friday,Reset personal spaces
+jarod,Friday,Empty household trash cans as needed
+jarod,Friday,Take out recycling
+jarod,Friday,Wipe trash can lids
+jarod,Friday,Clean around trash cans
+jarod,Friday,Declutter kitchen surfaces
+jarod,Friday,Organize cleaning supplies
+alexandria,Saturday,Strip bed sheets
+alexandria,Saturday,Remove pillowcases
+alexandria,Saturday,Wash bedding
+alexandria,Saturday,Wash bathroom towels
+alexandria,Saturday,Wash bath mats
+alexandria,Saturday,Put fresh sheets on bed
+alexandria,Saturday,Fold personal laundry
+alexandria,Saturday,Put away personal laundry
+jarod,Saturday,Vacuum bedroom
+jarod,Saturday,Vacuum living room
+jarod,Saturday,Sweep kitchen
+jarod,Saturday,Sweep bathroom
+jarod,Saturday,Mop all hard floors
+jarod,Saturday,Clean floor corners and edges
+jarod,Saturday,Help finish bedding and towel laundry
+jarod,Saturday,Fold personal laundry
+jarod,Saturday,Put away personal laundry
+alexandria,Sunday,Prepare work outfits
+alexandria,Sunday,Organize work bag
+alexandria,Sunday,Check personal laundry needs
+alexandria,Sunday,Reset bedside table
+alexandria,Sunday,Prepare personal belongings for Monday
+jarod,Sunday,Check cleaning supplies
+jarod,Sunday,Check household essentials
+jarod,Sunday,Check kitchen trash
+jarod,Sunday,Reset kitchen for Monday
+jarod,Sunday,Put away miscellaneous household items
+alexandria,Week 1,Deep-clean refrigerator shelves
+alexandria,Week 1,Remove and wash refrigerator drawers
+alexandria,Week 1,Organize refrigerator contents
+alexandria,Week 1,Organize pantry
+alexandria,Week 1,Check pantry expiration dates
+alexandria,Week 1,Clean and organize utensil drawer
+jarod,Week 1,Deep-clean oven
+jarod,Week 1,Clean oven racks
+jarod,Week 1,Clean range hood
+jarod,Week 1,Clean range hood filter
+jarod,Week 1,Clean dishwasher filter
+jarod,Week 1,Wipe kitchen baseboards
+alexandria,Week 2,"Wash shower curtain, if washable"
+alexandria,Week 2,Clean shower curtain liner
+alexandria,Week 2,Organize bathroom drawers
+alexandria,Week 2,Clean makeup brushes
+alexandria,Week 2,Declutter expired toiletries
+alexandria,Week 2,Organize bathroom storage
+jarod,Week 2,Deep-clean shower grout
+jarod,Week 2,Scrub shower walls
+jarod,Week 2,Remove mineral buildup from fixtures
+jarod,Week 2,Deep-clean behind toilet
+jarod,Week 2,Deep-clean around toilet base
+jarod,Week 2,Wipe bathroom baseboards
+alexandria,Week 3,Organize closet
+alexandria,Week 3,Declutter dresser drawers
+alexandria,Week 3,Organize clothing and shoes
+alexandria,Week 3,Wash mattress protector
+alexandria,Week 3,Dust lamps
+alexandria,Week 3,Dust decorative items
+jarod,Week 3,Vacuum mattress
+jarod,Week 3,Thoroughly vacuum underneath bed
+jarod,Week 3,Dust ceiling fan
+jarod,Week 3,Wipe bedroom baseboards
+jarod,Week 3,Clean behind accessible bedroom furniture
+jarod,Week 3,Dust bedroom air vents
+alexandria,Week 4,Dust blinds
+alexandria,Week 4,Wipe windowsills
+alexandria,Week 4,Clean interior windows
+alexandria,Week 4,Wash throw blankets
+alexandria,Week 4,Wash removable decorative pillow covers
+alexandria,Week 4,Declutter unnecessary household items
+jarod,Week 4,Safely move accessible furniture
+jarod,Week 4,Vacuum underneath furniture
+jarod,Week 4,Wipe living room baseboards
+jarod,Week 4,Dust household air vents
+jarod,Week 4,Wash household trash cans
+jarod,Week 4,Dust living room ceiling fan

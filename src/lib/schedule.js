@@ -11,8 +11,8 @@ const emptyPerson = () => ({
 
 function normalizePeople(value) {
   const v = value.trim().toLowerCase();
-  if (['wife', 'her', 'she', 'w'].includes(v)) return ['wife'];
-  if (['husband', 'him', 'his', 'he', 'h'].includes(v)) return ['husband'];
+  if (['alexandria', 'wife', 'her', 'she'].includes(v)) return ['alexandria'];
+  if (['jarod', 'husband', 'him', 'his', 'he'].includes(v)) return ['jarod'];
   if (['both', 'all', 'us', 'everyone'].includes(v)) return [...PERSON_IDS];
   return null;
 }
@@ -32,12 +32,14 @@ const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g
 
 /**
  * CSV columns: person, section, task
- *   person:  wife | husband | both
+ *   person:  alexandria | jarod | both  (wife / husband also accepted)
+ *            "both" rows become shared reminders: shown in a pop-up, not checkable or counted.
  *   section: Everyday | Monday…Sunday | Week 1…Week 4 (monthly deep clean)
  */
 export function parseSchedule(text) {
   const rows = parseCsv(text || '');
   const schedule = Object.fromEntries(PERSON_IDS.map((id) => [id, emptyPerson()]));
+  schedule.reminders = []; // { text, section: 'Everyday' | day name | 'Week n' }
   const errors = [];
   const seen = new Set();
   let count = 0;
@@ -67,13 +69,20 @@ export function parseSchedule(text) {
     if (!people) return errors.push(`Row ${line}: unknown person "${r[cols.person]}"`);
     if (!section) return errors.push(`Row ${line}: unknown section "${r[cols.section]}"`);
 
+    if (people.length > 1) {
+      const label = section.type === 'everyday' ? 'Everyday' : section.type === 'day' ? section.day : `Week ${section.week}`;
+      schedule.reminders.push({ text: task, section: label });
+      count++;
+      return;
+    }
+
     for (const p of people) {
       const key = section.type === 'everyday' ? 'everyday' : section.type === 'day' ? section.day : `week${section.week}`;
       let id = `${p}:${key}:${slug(task)}`;
       for (let n = 2; seen.has(id); n++) id = `${p}:${key}:${slug(task)}-${n}`;
       seen.add(id);
 
-      const item = { id, text: task, shared: people.length > 1 };
+      const item = { id, text: task };
       const target = schedule[p];
       if (section.type === 'everyday') target.everyday.push(item);
       else if (section.type === 'day') target.days[section.day].push(item);
@@ -89,16 +98,18 @@ export function scheduleToCsv(schedule) {
   const rows = [['person', 'section', 'task']];
   for (const p of PERSON_IDS) {
     const s = schedule[p];
-    // "both" tasks are stored per person; write them once.
-    const add = (section) => (t) => {
-      if (!t.shared) rows.push([p, section, t.text]);
-      else if (p === PERSON_IDS[0]) rows.push(['both', section, t.text]);
-    };
-    s.everyday.forEach(add('Everyday'));
-    DAY_NAMES.forEach((d) => s.days[d].forEach(add(d)));
-    [1, 2, 3, 4].forEach((w) => s.weeks[w].forEach(add(`Week ${w}`)));
+    s.everyday.forEach((t) => rows.push([p, 'Everyday', t.text]));
+    DAY_NAMES.forEach((d) => s.days[d].forEach((t) => rows.push([p, d, t.text])));
+    [1, 2, 3, 4].forEach((w) => s.weeks[w].forEach((t) => rows.push([p, `Week ${w}`, t.text])));
   }
+  schedule.reminders.forEach((r) => rows.push(['both', r.section, r.text]));
   return toCsv(rows);
+}
+
+/** Shared reminders that apply on this date (every day, today's weekday, this week's deep clean). */
+export function remindersFor(reminders, date, week) {
+  const today = DAY_NAMES[date.getDay()];
+  return reminders.filter((r) => r.section === 'Everyday' || r.section === today || r.section === `Week ${week}`);
 }
 
 /** Ordered sections for one person on one date: monthly deep clean (pinned) → every day → today. */
@@ -112,6 +123,8 @@ export function buildSections(personSchedule, date, week) {
       key: 'deep',
       scope: 'week',
       pinned: true,
+      collapsible: true,
+      defaultOpen: date.getDay() === 6, // open on Saturday, collapsed otherwise
       eyebrow: deep ? `Pinned · Monthly Deep Clean · Week ${week}` : 'Pinned · Monthly Deep Clean',
       title: deep ? deep.name : 'Catch-up Week',
       note: deep
